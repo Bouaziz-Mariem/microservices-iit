@@ -1,0 +1,96 @@
+0:26:40 Tab10 FinishNav36
+0:26:40 Tab10 PageLoad
+0:32:51 Microsoft.NewBrowser_Popup
+0:32:51 Microsoft.BrowserList.AddBrowser
+0:32:51 Browser11 Insert active Tab11 at 0
+0:32:51 Tab11 StartNav37 #auto_toplevel
+0:32:51 Tab11 StartNav38 #typed
+0:32:51 Tab11 FinishNav37
+0:32:51 Tab11 PageLoad
+0:32:51 Tab11 FinishNav38
+0:32:51 Tab11 PageLoad
+0:32:51 Tab11 StartNav39 #typed
+0:32:51 Tab11 FinishNav39
+0:32:51 Tab11 PageLoad
+0:32:52 Tab11 StartNav40 #typed
+0:32:52 Tab11 FinishNav40
+0:32:52 Tab11 PageLoad
+0:32:56 Tab11 StartNav41 #typed
+0:32:56 Tab11 FinishNav41
+0:32:56 Tab11 PageLoad
+0:33:00 Tab11 StartNav42 #typed
+0:33:00 Tab11 FinishNav42
+0:33:00 Tab11 PageLoad
+0:33:05 Tab11 StartNav43 #typed
+0:33:05 Tab11 FinishNav43
+0:33:05 Tab11 PageLoad
+0:33:09 Tab11 StartNav44 #typed
+0:33:09 Tab11 FinishNav44
+0:33:09 Tab11 PageLoad
+0:33:14 Tab11 StartNav45 #typed
+0:33:14 Tab11 FinishNav45
+0:33:14 Tab11 PageLoad
+0:33:38 Tab11 StartNav46 #typed
+0:33:38 Tab11 FinishNav46
+0:33:38 Tab11 PageLoad
+0:33:54 Tab11 StartNav47 #typed
+0:33:54 Tab11 FinishNav47
+0:33:54 Tab11 PageLoad
+0:34:25 Tab11 StartNav48 #typed
+0:34:25 Tab11 FinishNav48
+0:34:25 Tab11 PageLoad
+0:34:26 Tab11 StartNav49 #typed
+0:34:26 Tab11 FinishNav49
+0:34:26 Tab11 PageLoad
+0:34:35 Tab11 StartNav50 #typed
+0:34:35 Tab11 FinishNav50
+0:34:35 Tab11 PageLoad
+0:34:38 Tab11 StartNav51 #typed
+0:34:38 Tab11 FinishNav51
+0:34:38 Tab11 PageLoad
+0:34:39 Tab11 StartNav52 #typed
+0:34:39 Tab11 FinishNav52
+0:34:39 Tab11 PageLoad
+0:34:46 Tab11 StartNav53 #typed
+0:34:46 Tab11 FinishNav53
+0:34:46 Tab11 PageLoad
+0:34:50 Tab11 StartNav54 #typed
+0:34:50 Tab11 FinishNav54
+0:34:50 Tab11 PageLoad
+0:34:58 Tab11 StartNav55 #typed
+0:34:58 Tab11 FinishNav55
+0:34:58 Tab11 PageLoad
+0:38:41 Microsoft.NewBrowser_Popup
+0:38:41 Microsoft.BrowserList.AddBrowser
+0:38:41 Browser12 Insert active Tab12 at 0
+0:38:41 Tab12 StartNav56 #auto_toplevel
+0:38:41 Tab12 StartNav57 #typed
+0:38:41 Tab12 FinishNav56
+0:38:41 Tab12 PageLoad
+0:38:41 Tab12 FinishNav57
+0:38:41 Tab12 PageLoad
+0:38:43 Tab12 StartNav58 #typed
+0:38:43 Tab12 FinishNav58
+0:38:43 Tab12 PageLoad
+0:38:44 Tab12 StartNav59 #typed
+0:38:44 Tab12 FinishNav59
+0:38:44 Tab12 PageLoad
+0:41:04 Microsoft.NewBrowser_Popup
+0:41:04 Microsoft.BrowserList.AddBrowser
+0:41:04 Browser13 Insert active Tab13 at 0
+0:41:04 Tab13 StartNav60 #auto_toplevel
+0:41:04 Tab13 StartNav61 #typed
+0:41:05 Tab13 StartNav62 #typed
+0:41:05 Tab13 FinishNav60
+0:41:05 Tab13 PageLoad
+0:41:05 Tab13 FinishNav61
+0:41:05 Tab13 PageLoad
+0:41:05 Tab13 FinishNav62
+0:41:05 Tab13 PageLoad
+0:41:11 Tab1 StartNav63 #typed
+0:41:11 Tab1 FinishNav63
+0:41:11 Tab1 PageLoad
+0:41:23 Tab1 StartNav64 #typed
+0:41:23 Tab1 FinishNav64
+0:41:23 Tab1 PageLoad
+1:11:33 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

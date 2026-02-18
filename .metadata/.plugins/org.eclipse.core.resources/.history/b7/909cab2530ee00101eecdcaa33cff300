@@ -1,0 +1,5 @@
+package com.restaurant.menuservice.repository;
+
+public class PlatRepository {
+
+}
